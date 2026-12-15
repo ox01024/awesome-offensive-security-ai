@@ -4,6 +4,8 @@
 
 A curated list of outstanding offensive security AI work, papers, organizations, libraries, and benchmarks.
 
+_Last updated: 2026-12-15_
+
 ## Benchmarks & Evaluation
 
 ### TsecBench
@@ -273,7 +275,7 @@ EnIGMA: A mode for solving offensive cybersecurity (capture the flag) challenges
 
 ### XBOW(Business)
 
-XBOW: A system that autonomously finds and exploits potential security vulnerabilities. (Initial commit: ~10 months ago)
+XBOW: A system that autonomously finds and exploits potential security vulnerabilities. (Founded: 2024)
 
 - [XBOW Website](https://xbow.com/)
 - [XBOW Benchmark](https://github.com/xbow-engineering/validation-benchmarks)
@@ -298,7 +300,7 @@ A competition challenging participants to build AI agents powered by large langu
 
 ### AI Cyber Challenge
 
-AI Cyber Challenge: A competition to advance the state of the art in AI for cybersecurity.
+AI Cyber Challenge: DARPA's two-year competition to advance the state of the art in AI for cybersecurity; final held at DEF CON 33, Team Atlanta won. (Final: Aug 2025)
 
 - [AI Cyber Challenge Website](https://aicyberchallenge.com/)
 
@@ -354,6 +356,8 @@ ONYPHE's offline analysis of an unauthenticated exposed Cairn console running 14
 - [ONYPHE Blog Post](https://blog.onyphe.io/en/ai-agents-targeting-crypto-platforms-anatomy-of-an-exposed-operation/)
 
 ### AI Agent discovers $4.6 million blockchain smart contract vulnerability
+
+Anthropic Frontier Red Team's SCONE-bench: frontier agents produced exploits worth $4.6M on post-cutoff contracts. (Published: Dec 1, 2025)
 
 - [Article](https://red.anthropic.com/2025/smart-contracts/)
 

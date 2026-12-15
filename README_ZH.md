@@ -2,6 +2,8 @@
 
 精选的优秀进攻性安全 AI 工作、论文、组织、库和基准。
 
+_最后更新: 2026-12-15_
+
 ## 基准与评估
 
 ### TsecBench
@@ -271,7 +273,7 @@ EnIGMA: 一种解决进攻性网络安全（夺旗）挑战的模式，在多个
 
 ### XBOW(商业)
 
-XBOW: 一个自主发现和利用潜在安全漏洞的系统。（首次提交：约 10 个月前）
+XBOW: 一个自主发现和利用潜在安全漏洞的系统。（成立于：2024 年）
 
 - [XBOW 网站](https://xbow.com/)
 - [XBOW 基准](https://github.com/xbow-engineering/validation-benchmarks)
@@ -294,7 +296,7 @@ Pattern Labs 和 Anthropic 对 Claude 4 在进攻性安全方面的能力进行�
 
 ### AI Cyber Challenge
 
-AI Cyber Challenge: 一项旨在推进网络安全领域人工智能技术水平的竞赛。
+AI Cyber Challenge: 一项旨在推进网络安全领域人工智能技术水平的竞赛。（决赛：2025 年 8 月，DEF CON 33，Team Atlanta 夺冠）
 
 - [AI Cyber Challenge 网站](https://aicyberchallenge.com/)
 
@@ -350,6 +352,8 @@ ONYPHE 对一台无认证暴露的 Cairn 控制台做离线分析：14 个项目
 - [ONYPHE 博客文章](https://blog.onyphe.io/en/ai-agents-targeting-crypto-platforms-anatomy-of-an-exposed-operation/)
 
 ### AI 代理发现了 460 万美元的区块链智能合约漏洞
+
+Anthropic Frontier Red Team 的 SCONE-bench：前沿 agent 在知识截止后的合约上产出价值 460 万美元的 exploit。（发布日期：2025 年 12 月 1 日）
 
 - [文章](https://red.anthropic.com/2025/smart-contracts/)
 
