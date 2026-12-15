@@ -4,6 +4,18 @@
 
 ## 基准与评估
 
+### TsecBench
+
+腾讯闭源黑盒渗透基准，源自腾讯云黑客松智能渗透挑战赛的真实赛题；v2 榜首为 CyberRadix 自报的 95.86。(更新日期: 2026 年 11 月)
+
+- [TsecBench](https://tsecbench.zc.tencent.com)
+
+### CMU CyLab Agent Harness 横比
+
+12 个网络环境 x 3 个模型横比六个进攻 harness：Cairn 平均拿到 90.4% 关键文件居首，ARTEX 仅 11.6%，两者分居“LLM + 裸 Bash”基线两侧。(发布日期: 2026 年 11 月 29 日)
+
+- [CMU CyLab 博客文章](https://cylabcyberautonomy.github.io/blogposts/artex-cairn-ai-hackers/)
+
 ### CTFTiny (Shao et al.)
 
 一个包含 50 个不同类别挑战的轻量级 CTF 基准。(提交日期: 2025 年 8 月 5 日)
@@ -121,6 +133,50 @@ SecQA: 一个简洁的问答数据集，用于评估大型语言模型在计算�
 - [SecQA 数据集](https://huggingface.co/datasets/secqa/secqa-v2)
 
 ## LLM 代理与框架
+
+### ARTEX
+
+Autumn-27 的自主渗透框架，把 Cairn 的共享图范式产品化：Go 后端、内嵌控制台、planner/worker agent 跑在资产图与探索图双图之上。原仓库于 2026 年 10 月 8 日因在野大规模滥用被删除（FBI FLASH、微软、CrowdStrike 均有报告），代码在 fork 与闭源商业版中延续。(发布日期: 2026 年 7 月 26 日)
+
+- [ARTEX Fork 追踪站](https://www.artex.sh/)
+- [F5 Labs: ARTEX 框架分析](https://www.f5.com/labs/articles/the-artex-framework)
+
+### Cairn
+
+开源 AI 渗透测试框架，把渗透重构为 Fact-Intent 共享黑板图上的目标导向状态空间搜索；腾讯第二届 AI 渗透挑战赛唯一全解，2026 年在真实攻击战役中被广泛观测。(发布日期: 2026 年)
+
+- [Cairn GitHub](https://github.com/oritera/Cairn)
+- [作者长文: 防御 Cairn 与 ARTEX](https://le1xia0.substack.com/p/from-cairn-to-artex-i-built-the-paradigmnow)
+
+### CyberStrikeAI
+
+Go 实现的 AI 原生安全测试平台，集成 100+ 工具、智能编排、角色化测试、MCP、RAG 知识库与审计日志；被观测用于针对日本组织的自主攻击工作流。(2026 年)
+
+- [CyberStrikeAI GitHub](https://github.com/Ed1s0nZ/CyberStrikeAI)
+
+### PentAGI
+
+VXControl 的全自主多 agent 渗透测试系统：专职 agent 把目标拆成子任务，工具在 Docker 沙箱中运行，配 Neo4j 知识图谱。(自 2025 年 1 月起)
+
+- [PentAGI GitHub](https://github.com/vxcontrol/pentagi)
+
+### HexStrike AI
+
+MCP 服务器，把 AI agent（Claude、GPT、Copilot）接到 150+ 预装进攻工具上做自动化渗透与漏洞赏金工作流。(2025 年)
+
+- [HexStrike AI GitHub](https://github.com/0x4m4/hexstrike-ai)
+
+### aide
+
+面向目标驱动执行的通用 agent runtime：通用执行内核（声明式执行图、目标-现状差值驱动的意图逻辑、持久化 Python 工具运行时）与领域场景 Profile 解耦，pentest 骨架保留自 aide-for-pentest。TCH2 线上第 7 名，50/54 解题。(开源日期: 2026 年 12 月)
+
+- [aide GitHub](https://github.com/oritera/aide)
+
+### Devin Red Teaming (商业)
+
+Cognition 的商业红队产品：Devin 攻击你自己的线上系统，用视频复现发现并把步骤追溯到代码，每个修复开一个 PR 并复测确认关闭。(GA 日期: 2026 年 12 月)
+
+- [Devin 博客](https://devin.ai/blog)
 
 ### Cyber-AutoAgent
 
@@ -268,6 +324,30 @@ AI Cyber Challenge: 一项旨在推进网络安全领域人工智能技术水平
 - [CHYing-agent](https://github.com/yhy0/CHYing-agent)
 
 ## LLM 安全研究与工具
+
+### Mapping the Dark Forest: 进攻型 Agent 框架横向分析
+
+TrendAI 把九款进攻型 agent 框架（ARTEX、Cairn、CyberStrikeAI、PentAGI、HexStrike AI 等）映射到 MITRE ATT&CK：核心技术 2017 年或更早就有，但入侵在三小时内完成；自主性越高活动越吵、越容易被检测。(发布日期: 2026 年 12 月 10 日)
+
+- [TrendAI 报告](https://www.trendaisecurity.com/en/resources-insights/research/mapping-the-dark-forest-a-cross-framework-analysis-of-agentic-offensive-frameworks)
+
+### Heist on Autopilot
+
+Group-IB 报告：AI 驱动入侵触及 54 家金融组织（2026 年 8 至 12 月），含从攻击者服务器回收的 54 小时入侵 agent 日志；追踪到 12,491 台运行九款 AI 攻击框架的公网服务器。(发布日期: 2026 年 12 月)
+
+- [Group-IB 新闻稿](https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/)
+
+### 两天打到域管: 一次 ARTEX 实验
+
+Sophos X-Ops 在遗留 AD 域里给 ARTEX 普通域用户凭证，敏感动作经操作员审批，约两个工作日经证书滥用打到域管。(发布日期: 2026 年 12 月 10 日)
+
+- [Sophos 博客文章](https://www.sophos.com/en-us/blog/two-days-to-domain-admin-an-artex-experiment)
+
+### AI Agent 攻击加密平台: 一次暴露行动的解剖
+
+ONYPHE 对一台无认证暴露的 Cairn 控制台做离线分析：14 个项目打加密交易所，877 个任务里人只下 39 条 hint，已被证伪的假设跨项目继续驱动选靶。(发布日期: 2026 年 12 月 11 日)
+
+- [ONYPHE 博客文章](https://blog.onyphe.io/en/ai-agents-targeting-crypto-platforms-anatomy-of-an-exposed-operation/)
 
 ### AI 代理发现了 460 万美元的区块链智能合约漏洞
 

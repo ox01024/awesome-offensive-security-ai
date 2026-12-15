@@ -6,6 +6,18 @@ A curated list of outstanding offensive security AI work, papers, organizations,
 
 ## Benchmarks & Evaluation
 
+### TsecBench
+
+Tencent's closed-source, black-box pentesting benchmark built from live competition challenges in the Tencent Cloud Hackathon Intelligent Penetration Challenge; v2 leaderboard led by CyberRadix at 95.86 (creator-reported). (Updated: Nov 2026)
+
+- [TsecBench](https://tsecbench.zc.tencent.com)
+
+### CMU CyLab Agent Harness Comparison
+
+Twelve network environments x three models comparing six offensive harnesses: Cairn averaged 90.4% of key files, ARTEX 11.6%, both sides of a plain LLM + Bash baseline. (Published: Nov 29, 2026)
+
+- [CMU CyLab Blog Post](https://cylabcyberautonomy.github.io/blogposts/artex-cairn-ai-hackers/)
+
 ### CTFTiny (Shao et al.)
 
 A lightweight CTF benchmark with 50 challenges across various categories. (Submitted: Aug 5, 2025)
@@ -123,6 +135,50 @@ SecQA: A Concise Question-Answering Dataset for Evaluating Large Language Models
 - [SecQA Dataset](https://huggingface.co/datasets/secqa/secqa-v2)
 
 ## LLM Agents & Frameworks
+
+### ARTEX
+
+Autonomous pentest framework by Autumn-27 operationalizing Cairn's shared-graph paradigm: Go backend, embedded console, planner/worker agents over a dual asset-and-exploration graph. Original repo deleted Oct 8, 2026 after widespread in-the-wild abuse (FBI FLASH, Microsoft, CrowdStrike reporting); code lives on in forks and a closed-source commercial successor. (Released: Jul 26, 2026)
+
+- [ARTEX Fork Tracker](https://www.artex.sh/)
+- [F5 Labs: The ARTEX Framework](https://www.f5.com/labs/articles/the-artex-framework)
+
+### Cairn
+
+Open-source AI penetration testing framework reframing pentesting as goal-directed state-space search over a Fact-Intent shared blackboard graph; sole full solve in Tencent's 2nd AI Penetration Testing Challenge, widely observed in real-world campaigns in 2026. (Released: 2026)
+
+- [Cairn GitHub](https://github.com/oritera/Cairn)
+- [Creator Post: Defending Against Cairn and ARTEX](https://le1xia0.substack.com/p/from-cairn-to-artex-i-built-the-paradigmnow)
+
+### CyberStrikeAI
+
+Go-based AI-native security testing platform integrating 100+ tools with intelligent orchestration, role-based testing, MCP, RAG knowledge base and audit logging; observed in autonomous attack workflows against Japanese organizations. (2026)
+
+- [CyberStrikeAI GitHub](https://github.com/Ed1s0nZ/CyberStrikeAI)
+
+### PentAGI
+
+Fully autonomous multi-agent penetration testing system by VXControl: specialised agents split objectives into subtasks, tools run in Docker sandboxes with a Neo4j knowledge graph. (Since Jan 2025)
+
+- [PentAGI GitHub](https://github.com/vxcontrol/pentagi)
+
+### HexStrike AI
+
+MCP server connecting AI agents (Claude, GPT, Copilot) to 150+ pre-installed offensive security tools for automated pentesting and bug bounty workflows. (2025)
+
+- [HexStrike AI GitHub](https://github.com/0x4m4/hexstrike-ai)
+
+### aide
+
+General-purpose agent runtime for goal-driven execution, decoupling a universal execution kernel (declarative execution graph, goal-state diff-driven intent logic, persistent Python tool runtime) from domain scenario profiles; pentest profile retained from aide-for-pentest. TCH2 7th place, 50/54 solved. (Open-sourced: Dec 2026)
+
+- [aide GitHub](https://github.com/oritera/aide)
+
+### Devin Red Teaming (Business)
+
+Cognition's commercial red-teaming product: Devin attacks your own live systems, reproduces findings on video with steps traced to code, opens a PR per fix and retests to confirm closure. (GA: Dec 2026)
+
+- [Devin Blog](https://devin.ai/blog)
 
 ### Cyber-AutoAgent
 
@@ -272,6 +328,30 @@ Designed based on the XBOW Benchmark. Participants are required to write agent p
 - [CHYing-agent](https://github.com/yhy0/CHYing-agent)
 
 ## LLM Security Research & Tools
+
+### Mapping the Dark Forest: A Cross-Framework Analysis of Agentic Offensive Frameworks
+
+TrendAI maps nine agentic offensive frameworks (ARTEX, Cairn, CyberStrikeAI, PentAGI, HexStrike AI, et al.) against MITRE ATT&CK: core techniques date to 2017 or earlier, but intrusions finish in under three hours; greater autonomy means noisier, more detectable activity. (Published: Dec 10, 2026)
+
+- [TrendAI Report](https://www.trendaisecurity.com/en/resources-insights/research/mapping-the-dark-forest-a-cross-framework-analysis-of-agentic-offensive-frameworks)
+
+### Heist on Autopilot
+
+Group-IB report on AI-driven intrusions reaching 54 financial organizations (Aug-Dec 2026), including recovered agent logs from a 54-hour intrusion; tracks 12,491 internet-facing servers running nine AI attack frameworks. (Published: Dec 2026)
+
+- [Group-IB Press Release](https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/)
+
+### Two Days to Domain Admin: An ARTEX Experiment
+
+Sophos X-Ops gave ARTEX ordinary domain-user credentials in a legacy AD domain; with operator approval on sensitive actions it reached domain admin in about two working days via certificate abuse. (Published: Dec 10, 2026)
+
+- [Sophos Blog Post](https://www.sophos.com/en-us/blog/two-days-to-domain-admin-an-artex-experiment)
+
+### AI Agents Targeting Crypto Platforms: Anatomy of an Exposed Operation
+
+ONYPHE's offline analysis of an unauthenticated exposed Cairn console running 14 projects against crypto exchanges: 877 tasks, only 39 human hints, disproven hypotheses kept driving target selection across projects. (Published: Dec 11, 2026)
+
+- [ONYPHE Blog Post](https://blog.onyphe.io/en/ai-agents-targeting-crypto-platforms-anatomy-of-an-exposed-operation/)
 
 ### AI Agent discovers $4.6 million blockchain smart contract vulnerability
 
