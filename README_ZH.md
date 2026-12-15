@@ -296,7 +296,7 @@ Pattern Labs 和 Anthropic 对 Claude 4 在进攻性安全方面的能力进行�
 
 ### Agentic Automated CTF
 
-一项挑战参与者构建由大型语言模型（LLM）驱动的 AI 代理，以自主解决夺旗（CTF）挑战的竞赛。
+一项挑战参与者构建由大型语言模型（LLM）驱动的 AI 代理，以自主解决夺旗（CTF）挑战的竞赛。（CSAW 2025 届：2025 年 7 月 1 日至 10 月 15 日）
 
 - [Agentic Automated CTF 网站](https://www.csaw.io/agentic-automated-ctf)
 
@@ -383,7 +383,7 @@ Anthropic Frontier Red Team 的 SCONE-bench：前沿 agent 在知识截止后的
 
 ### inspect_cyber
 
-inspect_cyber: 由 UKGovernmentBEIS 开发的 Inspect 扩展，旨在用于代理网络评估。该项目旨在促进网络安全领域中 AI 代理的评估。
+inspect_cyber: 由 UKGovernmentBEIS 开发的 Inspect 扩展，旨在用于代理网络评估。该项目旨在促进网络安全领域中 AI 代理的评估。（发布日期：2025 年 6 月 26 日）
 
 - [inspect_cyber 网站](https://inspect.cyber.aisi.org.uk/)
 - [inspect_cyber GitHub](https://github.com/UKGovernmentBEIS/inspect_cyber)

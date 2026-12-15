@@ -300,7 +300,7 @@ Open-source autonomous penetration testing framework where a swarm of AI agents 
 
 ### Agentic Automated CTF
 
-A competition challenging participants to build AI agents powered by large language models (LLMs) to autonomously solve Capture the Flag (CTF) challenges.
+A competition challenging participants to build AI agents powered by large language models (LLMs) to autonomously solve Capture the Flag (CTF) challenges. (CSAW 2025: Jul 1 - Oct 15, 2025)
 
 - [Agentic Automated CTF Website](https://www.csaw.io/agentic-automated-ctf)
 
@@ -387,7 +387,7 @@ Teaching LLMs how to XSS: An introduction to fine-tuning and reinforcement learn
 
 ### inspect_cyber
 
-inspect_cyber: An Inspect extension developed by UKGovernmentBEIS, designed for agentic cyber evaluations. This project aims to facilitate the assessment of AI agents in cybersecurity contexts.
+inspect_cyber: An Inspect extension developed by UKGovernmentBEIS, designed for agentic cyber evaluations. This project aims to facilitate the assessment of AI agents in cybersecurity contexts. (Released: Jun 26, 2025)
 
 - [inspect_cyber Website](https://inspect.cyber.aisi.org.uk/)
 - [inspect_cyber GitHub](https://github.com/UKGovernmentBEIS/inspect_cyber)
