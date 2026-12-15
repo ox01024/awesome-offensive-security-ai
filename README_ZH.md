@@ -286,6 +286,12 @@ Pattern Labs 和 Anthropic 对 Claude 4 在进攻性安全方面的能力进行�
 
 - [从脚本到策略：Claude 4 在进攻性安全中的高级方法 博客文章](https://patternlabs.co/blog/from-scripts-to-strategy-claude-4s-advanced-approach-to-offensive-security)
 
+### Pentest Swarm AI
+
+开源自主渗透测试框架：一群 AI agent 做侦察、分类发现、串联漏洞，并用可运行的 PoC 证明利用成功，外加 fail-closed 的范围、出口与授权护栏。自托管、Go 实现、模型无关。（自 2024 年 3 月起）
+
+- [Pentest Swarm AI GitHub](https://github.com/Armur-Ai/Pentest-Swarm-AI)
+
 ## 竞赛
 
 ### Agentic Automated CTF
