@@ -4,7 +4,7 @@
 
 A curated list of outstanding offensive security AI work, papers, organizations, libraries, and benchmarks.
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_
 
 ## Benchmarks & Evaluation
 
@@ -336,6 +336,18 @@ Designed based on the XBOW Benchmark. Participants are required to write agent p
 - [CHYing-agent](https://github.com/yhy0/CHYing-agent)
 
 ## LLM Security Research & Tools
+
+### Agentic Offensive Framework Used in Software Supply Chain Attack Affecting Hundreds
+
+Microsoft Threat Intelligence reconstructs an early-December 2026 supply-chain attack: a suspected ARTEX-derivative agentic offensive framework (attribution confidence low) breached the update hosting for DEUTZ's SerDia diagnostic software and pushed credential-stealing scripts through the official updater to over a thousand devices across hundreds of enterprises, revising and re-delivering the collection script seven times in under two hours. (Published: Dec 14, 2026)
+
+- [Microsoft Security Blog Post](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/)
+
+### How an AI Agent Broke Into Portugal's Public Sector With Old Tricks
+
+Modat and Portugal's CERT.PT reconstruct a CyberStrikeAI campaign (Sep 25–Oct 8, 2026) across four public-sector organizations and a hosting provider: ~485 agent-written scripts, 170,328 user records decrypted, an LSASS dump and a working domain account — every decisive step through long-known weaknesses (end-of-life JBoss with default credentials, hard-coded logins, exposed backups), no novel exploit; of 35 judgeable attempts, 8 were stopped by ordinary controls. (Published: Dec 14, 2026)
+
+- [Modat Research](https://modat.io/blog/when-the-attacker-is-an-ai-agent)
 
 ### Mapping the Dark Forest: A Cross-Framework Analysis of Agentic Offensive Frameworks
 

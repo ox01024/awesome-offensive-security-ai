@@ -2,7 +2,7 @@
 
 精选的优秀进攻性安全 AI 工作、论文、组织、库和基准。
 
-_最后更新: 2026-12-15_
+_最后更新: 2026-12-16_
 
 ## 基准与评估
 
@@ -332,6 +332,18 @@ AI Cyber Challenge: 一项旨在推进网络安全领域人工智能技术水平
 - [CHYing-agent](https://github.com/yhy0/CHYing-agent)
 
 ## LLM 安全研究与工具
+
+### Agentic Offensive Framework Used in Software Supply Chain Attack Affecting Hundreds
+
+微软威胁情报还原 2026 年 12 月初的供应链攻击：疑似 ARTEX 衍生的进攻型 agent 框架（归因置信度低）攻陷德国 DEUTZ 诊断软件 SerDia 的更新托管，借官方更新器向数百家企业、逾千台设备推送窃密脚本，两小时内改版重发 7 次。(发布日期: 2026 年 12 月 14 日)
+
+- [微软安全博客](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/)
+
+### How an AI Agent Broke Into Portugal's Public Sector With Old Tricks
+
+Modat 与葡萄牙 CERT.PT 联合还原 CyberStrikeAI 两周入侵案（2026 年 9 月 25 日至 10 月 8 日）：4 家公共机构加 1 家托管商，约 485 个 agent 自写脚本，解密 170,328 条用户记录、dump LSASS、拿到可用域账号——入口全是老问题（过期 JBoss 加默认口令、硬编码登录、配置备份），没有新 exploit；35 次可判定尝试里 8 次被普通控制挡住。(发布日期: 2026 年 12 月 14 日)
+
+- [Modat 研究报告](https://modat.io/blog/when-the-attacker-is-an-ai-agent)
 
 ### Mapping the Dark Forest: 进攻型 Agent 框架横向分析
 
