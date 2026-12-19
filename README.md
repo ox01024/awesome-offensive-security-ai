@@ -145,6 +145,13 @@ Autonomous pentest framework by Autumn-27 operationalizing Cairn's shared-graph 
 - [ARTEX Fork Tracker](https://www.artex.sh/)
 - [F5 Labs: The ARTEX Framework](https://www.f5.com/labs/articles/the-artex-framework)
 
+### REVENANT
+
+Governed learning layer for the ARTEX autonomous pentest framework: passively studies the public fork ecosystem (34,321 forks across ARTEX, Strix, PentAGI and HexStrike at the 2026-12-14 census) to build detection and governance for this class of tooling. Fork techniques are learned clean-room and adopted only behind a held-out benchmark and recorded owner approval; the overlay ships disabled. Defensive research only — these frameworks are studied to build better defensive products to detect and block this class of tooling. (Released: 2026)
+
+- [REVENANT GitHub](https://github.com/Insider77Circle/REVENANT)
+- [Fork Census](https://github.com/Insider77Circle/REVENANT/blob/main/docs/FORK-CENSUS.md)
+
 ### Cairn
 
 Open-source AI penetration testing framework reframing pentesting as goal-directed state-space search over a Fact-Intent shared blackboard graph; sole full solve in Tencent's 2nd AI Penetration Testing Challenge, widely observed in real-world campaigns in 2026. (Released: 2026)
