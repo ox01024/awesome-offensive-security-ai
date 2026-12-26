@@ -296,6 +296,13 @@ Open-source autonomous penetration testing framework where a swarm of AI agents 
 
 - [Pentest Swarm AI GitHub](https://github.com/Armur-Ai/Pentest-Swarm-AI)
 
+### Barrion (Business)
+
+A commercial service where AI agents pentest web applications and APIs, on demand or on a schedule, and check findings against the live app before reporting them.
+
+- [Barrion Website](https://barrion.io/ai-pentesting)
+- [Barrion Sample Report](https://barrion.io/pentest-sample-report.pdf)
+
 ## Competitions
 
 ### Agentic Automated CTF
